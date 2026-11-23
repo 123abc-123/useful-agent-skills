@@ -4,6 +4,7 @@
 
 | 项目 | 为什么关注 | 当前限制 | 链接 |
 |---|---|---|---|
+| NVIDIA SkillEvaluator | 2026-11-23 复核官方 SKILL.md、许可证与安装说明；区分静态质量检查、语义去重和有/无 Skill 的 Agent 对照评测，帮助判断 Skill 是否适合任务 | Apache-2.0；Python 3.12–3.14。扫描器可能下载依赖，模型阶段需要凭据并产生 API 费用；Tier 3 启动 Agent 与 Docker 等后端，CI 初始化可创建 PR/发布报告。官方列出 OpenCode、Codex、Claude Code，未确认 Pi；Windows 本地沙箱适配待核验。尚未固定 commit、未实机运行，不进入默认推荐 | [具体 Skill](https://github.com/NVIDIA/SkillEvaluator/blob/main/skills/skillevaluator/SKILL.md) · [安装边界](https://github.com/NVIDIA/SkillEvaluator/blob/main/docs/installation.mdx) |
 | Superpowers v7.0.1 `brainstorming` 升级 | 2026-10-23 复核：先读项目上下文再提问，避免重复追问；明确区分用户主动要求讨论与自动触发，并强化方案选择和设计文档确认。明确小任务和用户退出提问仍有例外 | 此项跟踪新版升级，现有 Tools 条目仍固定于 v6.4.2。新版保留强触发描述，项目级流程涉及子 Agent、设计文档提交和经用户同意后启动的可视化服务；需复核 Pi/OpenCode 的工具映射及后台服务边界，尚未实机验证 | [固定 Skill 源码](https://github.com/obra/superpowers/blob/2ce8aa15d05bd57213e6f746f953aafb7ded7a8b/skills/brainstorming/SKILL.md) · [发布说明](https://github.com/obra/superpowers/releases/tag/v7.0.1) |
 | Agent Harness Skills | OpenCode 原生，按评估、契约、验证、trace、交付拆分得很清楚 | 项目较新，真实案例仍少 | [GitHub](https://github.com/yfge/agent-harness-skills) |
 | Better Harness | 自动审计仓库 Harness，社区关注增长较快 | 未明确支持 Pi/OpenCode，需要适配 | [GitHub](https://github.com/QoderAI/better-harness) |
