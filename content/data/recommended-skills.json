@@ -21,24 +21,6 @@
       "runtime_evidence": null
     },
     {
-      "name": "huggingface-community-evals",
-      "category": "evaluation",
-      "source": "huggingface/skills",
-      "path": "skills/huggingface-community-evals/SKILL.md",
-      "commit": "f3186efbbc322121eb5d0f31e70dd054b5481476",
-      "license": "Apache-2.0",
-      "purpose": "用 inspect-ai 和 lighteval 组织本地模型评测。",
-      "score": 90,
-      "risk": "medium",
-      "source_path": "verified",
-      "install_syntax": "verified",
-      "runtime_pi": "not-run",
-      "runtime_opencode": "not-run",
-      "last_verified": "2026-09-18",
-      "pinning_status": "pending-upstream-commit-verification",
-      "runtime_evidence": null
-    },
-    {
       "name": "trl-training",
       "category": "training",
       "source": "huggingface/skills",

@@ -39,3 +39,7 @@
 - 能说明具体节省哪一步工作，而非只有泛化宣传；
 - 在 Pi 或 OpenCode 上能直接运行，或适配成本清楚；
 - 对脚本、依赖、网络和敏感信息行为完成审查。
+
+## 2026-12-29 · Hugging Face 社区评测
+
+[原仓库](https://github.com/huggingface/skills) 的主分支已无法访问原路径 `skills/huggingface-community-evals/SKILL.md`，当前技能表也未列出该名称。已撤出默认安装。重新收录前需确认替代入口，并复核模型下载、执行依赖和远程评测费用。

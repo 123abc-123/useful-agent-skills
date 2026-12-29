@@ -3,126 +3,126 @@
   "repositories": {
     "123abc-123/useful-agent-skills": {
       "stars": 0,
-      "checked_at": "2026-11-23T13:05:51+00:00",
+      "checked_at": "2026-12-29T11:24:34+00:00",
       "pushed_at": "2026-10-26T10:47:30Z",
       "archived": false,
       "api_url": "https://api.github.com/repos/123abc-123/useful-agent-skills"
     },
     "K-Dense-AI/scientific-agent-skills": {
-      "stars": 58186,
-      "checked_at": "2026-11-23T13:05:51+00:00",
-      "pushed_at": "2026-11-23T09:18:27Z",
+      "stars": 62104,
+      "checked_at": "2026-12-29T11:24:34+00:00",
+      "pushed_at": "2026-12-28T09:16:40Z",
       "archived": false,
       "api_url": "https://api.github.com/repos/K-Dense-AI/scientific-agent-skills"
     },
     "addyosmani/agent-skills": {
-      "stars": 119906,
-      "checked_at": "2026-11-23T13:05:51+00:00",
-      "pushed_at": "2026-11-18T20:06:38Z",
+      "stars": 127314,
+      "checked_at": "2026-12-29T11:24:34+00:00",
+      "pushed_at": "2026-12-23T22:32:00Z",
       "archived": false,
       "api_url": "https://api.github.com/repos/addyosmani/agent-skills"
     },
     "anthropics/skills": {
-      "stars": 199260,
-      "checked_at": "2026-11-23T13:05:51+00:00",
-      "pushed_at": "2026-11-16T14:22:50Z",
+      "stars": 213334,
+      "checked_at": "2026-12-29T11:24:34+00:00",
+      "pushed_at": "2026-12-22T19:50:01Z",
       "archived": false,
       "api_url": "https://api.github.com/repos/anthropics/skills"
     },
     "bluedusk/html-slides": {
-      "stars": 100,
-      "checked_at": "2026-11-23T13:05:51+00:00",
+      "stars": 107,
+      "checked_at": "2026-12-29T11:24:34+00:00",
       "pushed_at": "2026-11-02T10:07:04Z",
       "archived": false,
       "api_url": "https://api.github.com/repos/bluedusk/html-slides"
     },
     "cathrynlavery/diagram-design": {
-      "stars": 70686,
-      "checked_at": "2026-11-23T13:05:51+00:00",
-      "pushed_at": "2026-11-23T11:00:38Z",
+      "stars": 84639,
+      "checked_at": "2026-12-29T11:24:34+00:00",
+      "pushed_at": "2026-12-28T19:39:37Z",
       "archived": false,
       "api_url": "https://api.github.com/repos/cathrynlavery/diagram-design"
     },
     "f-labs-io/agent-html-skills": {
       "stars": 72,
-      "checked_at": "2026-11-23T13:05:51+00:00",
+      "checked_at": "2026-12-29T11:24:34+00:00",
       "pushed_at": "2026-10-05T07:47:03Z",
       "archived": false,
       "api_url": "https://api.github.com/repos/f-labs-io/agent-html-skills"
     },
     "github/awesome-copilot": {
-      "stars": 41464,
-      "checked_at": "2026-11-23T13:05:51+00:00",
-      "pushed_at": "2026-11-23T02:29:40Z",
+      "stars": 42538,
+      "checked_at": "2026-12-29T11:24:34+00:00",
+      "pushed_at": "2026-12-29T05:20:01Z",
       "archived": false,
       "api_url": "https://api.github.com/repos/github/awesome-copilot"
     },
     "google/agents-cli": {
-      "stars": 6397,
-      "checked_at": "2026-11-23T13:05:51+00:00",
-      "pushed_at": "2026-11-17T18:14:03Z",
+      "stars": 6659,
+      "checked_at": "2026-12-29T11:24:34+00:00",
+      "pushed_at": "2026-12-23T10:19:51Z",
       "archived": false,
       "api_url": "https://api.github.com/repos/google/agents-cli"
     },
     "huggingface/skills": {
-      "stars": 11386,
-      "checked_at": "2026-11-23T13:05:51+00:00",
-      "pushed_at": "2026-11-20T23:41:21Z",
+      "stars": 11586,
+      "checked_at": "2026-12-29T11:24:34+00:00",
+      "pushed_at": "2026-12-29T06:47:05Z",
       "archived": false,
       "api_url": "https://api.github.com/repos/huggingface/skills"
     },
     "maxedapps/agent-skills": {
       "stars": 60,
-      "checked_at": "2026-11-23T13:05:51+00:00",
+      "checked_at": "2026-12-29T11:24:34+00:00",
       "pushed_at": "2026-09-26T07:22:42Z",
       "archived": false,
       "api_url": "https://api.github.com/repos/maxedapps/agent-skills"
     },
     "microsoft/playwright-cli": {
-      "stars": 15401,
-      "checked_at": "2026-11-23T13:05:51+00:00",
-      "pushed_at": "2026-11-18T18:50:52Z",
+      "stars": 16268,
+      "checked_at": "2026-12-29T11:24:34+00:00",
+      "pushed_at": "2026-12-29T00:14:07Z",
       "archived": false,
       "api_url": "https://api.github.com/repos/microsoft/playwright-cli"
     },
     "mlflow/skills": {
-      "stars": 91,
-      "checked_at": "2026-11-23T13:05:51+00:00",
-      "pushed_at": "2026-11-04T05:10:26Z",
+      "stars": 99,
+      "checked_at": "2026-12-29T11:24:34+00:00",
+      "pushed_at": "2026-12-24T18:57:22Z",
       "archived": false,
       "api_url": "https://api.github.com/repos/mlflow/skills"
     },
     "netresearch/agent-harness-skill": {
-      "stars": 8,
-      "checked_at": "2026-11-23T13:05:51+00:00",
-      "pushed_at": "2026-11-23T11:53:27Z",
+      "stars": 10,
+      "checked_at": "2026-12-29T11:24:34+00:00",
+      "pushed_at": "2026-12-29T08:37:29Z",
       "archived": false,
       "api_url": "https://api.github.com/repos/netresearch/agent-harness-skill"
     },
     "obra/superpowers": {
-      "stars": 324641,
-      "checked_at": "2026-11-23T13:05:51+00:00",
-      "pushed_at": "2026-11-03T23:24:58Z",
+      "stars": 345319,
+      "checked_at": "2026-12-29T11:24:34+00:00",
+      "pushed_at": "2026-12-25T21:18:50Z",
       "archived": false,
       "api_url": "https://api.github.com/repos/obra/superpowers"
     },
     "okooo5km/beautiful-mermaid-cli": {
       "stars": 28,
-      "checked_at": "2026-11-23T13:05:51+00:00",
+      "checked_at": "2026-12-29T11:24:34+00:00",
       "pushed_at": "2026-08-01T10:26:49Z",
       "archived": false,
       "api_url": "https://api.github.com/repos/okooo5km/beautiful-mermaid-cli"
     },
     "trailofbits/skills": {
-      "stars": 8364,
-      "checked_at": "2026-11-23T13:05:51+00:00",
-      "pushed_at": "2026-11-21T07:06:22Z",
+      "stars": 9214,
+      "checked_at": "2026-12-29T11:24:34+00:00",
+      "pushed_at": "2026-12-23T13:44:49Z",
       "archived": false,
       "api_url": "https://api.github.com/repos/trailofbits/skills"
     },
     "wjhuang88/onepage-skill": {
-      "stars": 3,
-      "checked_at": "2026-11-23T13:05:51+00:00",
+      "stars": 4,
+      "checked_at": "2026-12-29T11:24:34+00:00",
       "pushed_at": "2026-06-05T07:52:59Z",
       "archived": false,
       "api_url": "https://api.github.com/repos/wjhuang88/onepage-skill"

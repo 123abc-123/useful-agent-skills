@@ -8,7 +8,7 @@
       "name": "抖音 · 天丁《本周 Codex Skill 安装榜》",
       "type": "social",
       "url": "https://v.douyin.com/MqBahOecs54/",
-      "note": "2026-11-23 复查短链仍无法稳定读取；只作为发现入口，不宣称已核验视频名次。"
+      "note": "2026-12-29 复查短链仍无法稳定读取；只作为发现入口，不宣称已核验视频名次。"
     },
     {
       "name": "小红书热门“必装 Skill”清单观察",
@@ -56,7 +56,7 @@
       "name": "Skills.sh Ecosystem Dashboard",
       "type": "ecosystem-dashboard",
       "url": "https://skills-dashboard.olshansky.info/",
-      "note": "2026-11-22 快照覆盖 3,228 个 Skill、546 个发布者、622 个仓库与约 2.521 亿次累计安装；样本范围与旧快照不同，不直接据此计算生态增长率。"
+      "note": "2026-12-28 快照覆盖 3,313 个 Skill、559 个发布者和 639 个仓库，样本累计安装约 2.378 亿次。样本范围有变，不能据此推算近 7 天增量、周环比或卸载量。"
     },
     {
       "name": "SkillSignal · 近 7 天趋势报告",

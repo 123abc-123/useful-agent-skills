@@ -33,7 +33,6 @@ npx skills add 123abc-123/useful-agent-skills \
 ```bash
 npx skills add huggingface/skills \
   --skill huggingface-datasets \
-  --skill huggingface-community-evals \
   --skill trl-training \
   --skill train-sentence-transformers \
   -a pi -a opencode --copy
@@ -42,7 +41,6 @@ npx skills add huggingface/skills \
 | Skill | 精确源码 | 分数 | 风险 |
 |---|---|---:|---|
 | `huggingface-datasets` | [精确路径](https://github.com/huggingface/skills/blob/main/skills/huggingface-datasets/SKILL.md) | 92 | 中：网络与数据下载 |
-| `huggingface-community-evals` | [精确路径](https://github.com/huggingface/skills/blob/main/skills/huggingface-community-evals/SKILL.md) | 90 | 中：模型执行和依赖 |
 | `trl-training` | [精确路径](https://github.com/huggingface/skills/blob/main/skills/trl-training/SKILL.md) | 91 | 中：训练与云资源 |
 | `train-sentence-transformers` | [精确路径](https://github.com/huggingface/skills/blob/main/skills/train-sentence-transformers/SKILL.md) | 93 | 中：训练与模型上传 |
 

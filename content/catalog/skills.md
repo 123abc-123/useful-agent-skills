@@ -11,7 +11,6 @@
 | `trl-training` | 使用 TRL 设计训练与对齐流程 | SFT、偏好优化、RLHF 类任务 | 标准 | A | [Hugging Face Skills](https://github.com/huggingface/skills) |
 | `train-sentence-transformers` | 训练与评测文本向量模型 | 检索、聚类、语义匹配 | 标准 | A | [Hugging Face Skills](https://github.com/huggingface/skills) |
 | `huggingface-vision-trainer` | 组织视觉模型训练 | 分类、检测和视觉微调 | 标准 | A | [Hugging Face Skills](https://github.com/huggingface/skills) |
-| `huggingface-community-evals` | 构建和运行社区评测 | 模型横评、回归评测 | 标准 | A | [Hugging Face Skills](https://github.com/huggingface/skills) |
 | `huggingface-local-models` | 管理本地模型使用流程 | 内网、离线推理、原型验证 | 标准 | A | [Hugging Face Skills](https://github.com/huggingface/skills) |
 | `hf-mem` | 不下载权重即可估算权重内存与可选 KV cache | 本地模型、GPU 实例和量化选型 | 标准；需要 `uv`，私有模型才需要 HF Token | A | [固定源码](https://github.com/huggingface/skills/blob/c68f1b08d9eb3af22cdc1d3fb60e9cdb78522556/skills/hf-mem/SKILL.md) |
 | `huggingface-papers` | 搜索、理解与跟踪论文 | 技术调研、论文分享 | 标准 | A | [Hugging Face Skills](https://github.com/huggingface/skills) |
