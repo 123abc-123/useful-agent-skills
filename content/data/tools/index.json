@@ -449,8 +449,8 @@
           "picks": [
             {
               "source": "mlflow/skills",
-              "name": "agent-evaluation",
-              "reason": "适合已有 MLflow 工作流的团队，用数据集、scorer 和 trace 比较版本。"
+              "name": "mlflow-evaluation",
+              "reason": "仅供试用。先用脱敏输出比较版本，调用远程裁判前确认费用。"
             },
             {
               "source": "google/agents-cli",
@@ -480,7 +480,7 @@
             },
             {
               "source": "mlflow/skills",
-              "name": "instrumenting-with-mlflow-tracing",
+              "name": "mlflow-trace-instrumentation",
               "reason": "使用 MLflow 时可补充应用埋点，会修改代码，需谨慎试用。"
             }
           ]

@@ -43,3 +43,7 @@
 ## 2026-12-29 · Hugging Face 社区评测
 
 [原仓库](https://github.com/huggingface/skills) 的主分支已无法访问原路径 `skills/huggingface-community-evals/SKILL.md`，当前技能表也未列出该名称。已撤出默认安装。重新收录前需确认替代入口，并复核模型下载、执行依赖和远程评测费用。
+
+## 2026-12-31 · MLflow 远程评测与追踪
+
+[评测](https://github.com/mlflow/skills/blob/5ca5553403df3a434fba01782b06d0cf1f42f469/mlflow-evaluation/SKILL.md) 和 [埋点](https://github.com/mlflow/skills/blob/5ca5553403df3a434fba01782b06d0cf1f42f469/mlflow-trace-instrumentation/SKILL.md) 仅供按需试用。两个目录只含文档和参考材料，执行示例仍会调用项目依赖。先用脱敏的已有输出和本地规则。启用远程裁判前确认供应商凭据、数据范围和费用，写入 trace 前核对 MLFLOW_TRACKING_URI 与实验权限。仓库另提供的 Hook 不在此次安装范围内。

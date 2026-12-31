@@ -100,19 +100,19 @@ npx skills add google/agents-cli \
 | `google-agents-cli-eval` | [固定 commit](https://github.com/google/agents-cli/blob/5597738f14b5d4a490dfdefa282bc229003b7bbe/skills/google-agents-cli-eval/SKILL.md) | 90 | 中：会运行 Agent、模型评测和可选优化 |
 | `google-agents-cli-observability` | [固定 commit](https://github.com/google/agents-cli/blob/5597738f14b5d4a490dfdefa282bc229003b7bbe/skills/google-agents-cli-observability/SKILL.md) | 86 | 高：日志可能上传完整 prompt/response，并涉及云资源与 IAM |
 
-MLflow 官方仓库明确支持 OpenCode 和其他兼容 Agent Skills 的 Coding Agent。评测 Skill 依赖 tracing Skill，要求 MLflow 3.8+：
+MLflow 两项均为高风险试用。评测需要 MLflow 3.8+，已有输出可直接评分。需要采集新链路时再加埋点。下方命令按名称安装上游当前版本，表中链接固定到审查版本。
 
 ```bash
 npx skills add mlflow/skills \
-  --skill instrumenting-with-mlflow-tracing \
-  --skill agent-evaluation \
+  --skill mlflow-trace-instrumentation \
+  --skill mlflow-evaluation \
   -a pi -a opencode --copy
 ```
 
 | Skill | 固定源码 | 分数 | 风险 |
 |---|---|---:|---|
-| `agent-evaluation` | [固定 commit](https://github.com/mlflow/skills/blob/85ab69be2df4f92db82ddbf4be9ce63ab3722249/agent-evaluation/SKILL.md) | 89 | 中：会运行评测、调用模型并读写 MLflow 数据 |
-| `instrumenting-with-mlflow-tracing` | [固定 commit](https://github.com/mlflow/skills/blob/85ab69be2df4f92db82ddbf4be9ce63ab3722249/instrumenting-with-mlflow-tracing/SKILL.md) | 88 | 高：trace 可能包含 prompt、response、PII 和远端服务凭据 |
+| `mlflow-evaluation` | [固定 commit](https://github.com/mlflow/skills/blob/5ca5553403df3a434fba01782b06d0cf1f42f469/mlflow-evaluation/SKILL.md) | 89 | 高：远程裁判可能计费并接收评测数据 |
+| `mlflow-trace-instrumentation` | [固定 commit](https://github.com/mlflow/skills/blob/5ca5553403df3a434fba01782b06d0cf1f42f469/mlflow-trace-instrumentation/SKILL.md) | 88 | 高：trace 可能包含 prompt、response、PII 和远端服务凭据 |
 
 以上两个 Skill 的来源、路径与安装语法已核验；Pi/OpenCode 实机状态仍为 `not-run`。
 
